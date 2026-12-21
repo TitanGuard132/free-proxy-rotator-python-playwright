@@ -40,13 +40,17 @@ python proxy_rotator.py
 
 ---
 
-### Included Ready-to-Run Files
+### Included Ready-to-Run Files (`v1.1.0`)
 - `proxy_rotator.py` — Live Webshare REST API v2 proxy loader + automatic retry & IP rotation for Python `requests`
+- `examples/crawl4ai_proxy_rotator.py` — **NEW (`v1.1.0`)** Zero-429 AI RAG crawler wired to Webshare rotating endpoint for `Crawl4AI`
+- `examples/puppeteer_stealth_proxy.js` — **NEW (`v1.1.0`)** Headless Node.js Puppeteer script with authenticated proxy rotation
+- `examples/selenium_authenticated_proxy.py` — **NEW (`v1.1.0`)** Headless Selenium Wire script with automatic proxy auth
 - `examples/playwright_proxy.py` — Headless Chromium Playwright script with proxy username/password auth
 - `examples/scrapy_middleware.py` — Drop-in Scrapy `WebshareRotatingProxyMiddleware`
 - `examples/n8n_proxy_workflow.json` — Ready-to-import n8n HTTP Request node wired to Webshare rotating endpoint
 
-### Full Benchmarks & Interactive Savings Calculator
+### Full Benchmarks, Code Generator & Interactive Savings Calculator
+- **Interactive 6-Stack AI Agent & Scraper Proxy Generator (Crawl4AI / Puppeteer / Selenium / HTTPX):** https://titanguard132.github.io/webshare-proxy-guide/crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html
 - **Interactive Proxy Cost Savings Calculator (Webshare vs. Bright Data / Oxylabs / Decodo):** https://titanguard132.github.io/webshare-proxy-guide/
 - **60-Second Free 10-Proxy & Chrome Extension Guide:** https://titanguard132.github.io/webshare-proxy-guide/free-10-proxies-no-credit-card.html
 - **Persian Guide (راهنمای فارسی آی‌پی ثابت و ۱۰ پروکسی رایگان):** https://titanguard132.github.io/webshare-proxy-guide/fa.html
