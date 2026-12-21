@@ -1,0 +1,52 @@
+# Free Rotating Proxy Starter Kit for Python, Playwright, Scrapy & n8n (2026–2027)
+
+[![10 Free Proxies](https://img.shields.io/badge/Free_Tier-10_Proxies_(No_Card)-10b981?style=for-the-badge)](https://www.webshare.io/?referral_code=dwphcnxprp56)
+[![Protocols](https://img.shields.io/badge/Protocols-HTTP_%2B_SOCKS5-38bdf8?style=for-the-badge)](https://titanguard132.github.io/webshare-proxy-guide/)
+
+**Stop burning $300–$800/mo on overpriced enterprise proxy providers or fighting dead public proxy lists.**
+
+This production-ready starter kit gives you plug-and-play proxy rotation across **Python `requests`**, **Playwright**, **Scrapy**, and **n8n AI automation workflows** — powered by **[Webshare's permanent Free Tier (10 Free High-Speed Proxies + 1 GB/month, ZERO credit card required)](https://www.webshare.io/?referral_code=dwphcnxprp56)**.
+
+---
+
+### Quick Start in 60 Seconds (100% Free to Run Today)
+
+1. **Claim 10 FREE High-Speed Proxies (No Credit Card Required):**
+   👉 **[Create your free Webshare account here](https://www.webshare.io/?referral_code=dwphcnxprp56)** *(Code: `dwphcnxprp56` — tip: pause ad-blockers while signing up so your free account activates smoothly!)*
+2. **Copy your API key or Rotating Endpoint (`p.webshare.io:80`)** from the Webshare Dashboard -> API / Proxy List.
+3. **Clone & Run:**
+```bash
+git clone https://github.com/TitanGuard132/free-proxy-rotator-python-playwright.git
+cd free-proxy-rotator-python-playwright
+pip install -r requirements.txt
+cp .env.example .env
+# Paste your free Webshare API key into .env
+python proxy_rotator.py
+```
+
+---
+
+### Why Indie Developers, Scrapers & AI Agent Builders Choose Webshare Over Bright Data & Oxylabs
+
+| Provider | Free Tier (No Card) | Datacenter Entry | Static Residential (ISP) | Rotating Residential / GB | Chrome Extension |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Webshare](https://www.webshare.io/?referral_code=dwphcnxprp56)** | **10 Free Proxies + 1 GB/mo** | **$2.99/mo** (100 proxies) | **$6.00/mo** (20 ISP IPs — AT&T/Cox/Sprint) | **$3.50/GB** (down to **$1.40/GB**) | **Yes (Free)** |
+| **Bright Data** | Trial only (KYC/Card) | Enterprise pricing | High minimum | $8.00/GB list ($4 promo) | Paid |
+| **Oxylabs** | Trial only | Enterprise pricing | High minimum | $8.00/GB entry ($4–$6 tiers) | Paid |
+| **Decodo (Smartproxy)** | No permanent free tier | Higher entry | Higher entry | $4.00/GB PAYG ($2.75–$3.50) | Extension |
+
+> **Transparent Win-Win Note ($0 Extra Cost to You):**
+> Signing up directly on `webshare.io` gives the exact same pricing and **$0** support for maintaining this open-source starter kit. Signing up via **[this link](https://www.webshare.io/?referral_code=dwphcnxprp56)** gives you the **exact same 10 FREE proxies & 30% annual discount** while Webshare credits us for maintaining these free scraping templates at **$0 extra cost to you**.
+
+---
+
+### Included Ready-to-Run Files
+- `proxy_rotator.py` — Live Webshare REST API v2 proxy loader + automatic retry & IP rotation for Python `requests`
+- `examples/playwright_proxy.py` — Headless Chromium Playwright script with proxy username/password auth
+- `examples/scrapy_middleware.py` — Drop-in Scrapy `WebshareRotatingProxyMiddleware`
+- `examples/n8n_proxy_workflow.json` — Ready-to-import n8n HTTP Request node wired to Webshare rotating endpoint
+
+### Full Benchmarks & Interactive Savings Calculator
+- **Interactive Proxy Cost Savings Calculator (Webshare vs. Bright Data / Oxylabs / Decodo):** https://titanguard132.github.io/webshare-proxy-guide/
+- **60-Second Free 10-Proxy & Chrome Extension Guide:** https://titanguard132.github.io/webshare-proxy-guide/free-10-proxies-no-credit-card.html
+- **Persian Guide (راهنمای فارسی آی‌پی ثابت و ۱۰ پروکسی رایگان):** https://titanguard132.github.io/webshare-proxy-guide/fa.html
