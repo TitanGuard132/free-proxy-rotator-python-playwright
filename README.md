@@ -55,6 +55,7 @@ python proxy_rotator.py
 - `examples/n8n_proxy_workflow.json` — Ready-to-import n8n HTTP Request node wired to Webshare rotating endpoint
 
 ### Full Benchmarks, MCP Starter, Code Generator & Multilingual Guides
+- **NEW — Free 100% Client-Side Bulk Proxy Format Converter (HTTP / SOCKS5 / Playwright JSON / Python / cURL / Scrapy / .env):** https://titanguard132.github.io/webshare-proxy-guide/proxy-format-converter-tool.html
 - **NEW — Official Webshare Remote MCP Starter Template (Claude Code / Cursor / Windsurf / Cline):** https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter
 - **Interactive 6-Stack AI Agent & Scraper Proxy Generator (Crawl4AI / Puppeteer / Selenium / HTTPX):** https://titanguard132.github.io/webshare-proxy-guide/crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html
 - **Interactive Proxy Cost Savings Calculator (Webshare vs. Bright Data / Oxylabs / Decodo):** https://titanguard132.github.io/webshare-proxy-guide/
