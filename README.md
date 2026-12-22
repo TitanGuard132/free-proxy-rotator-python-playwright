@@ -40,17 +40,20 @@ python proxy_rotator.py
 
 ---
 
-### Included Ready-to-Run Files (`v1.1.0`)
+### Included Ready-to-Run Files (`v1.2.0`)
 - `proxy_rotator.py` — Live Webshare REST API v2 proxy loader + automatic retry & IP rotation for Python `requests`
-- `examples/crawl4ai_proxy_rotator.py` — **NEW (`v1.1.0`)** Zero-429 AI RAG crawler wired to Webshare rotating endpoint for `Crawl4AI`
-- `examples/puppeteer_stealth_proxy.js` — **NEW (`v1.1.0`)** Headless Node.js Puppeteer script with authenticated proxy rotation
-- `examples/selenium_authenticated_proxy.py` — **NEW (`v1.1.0`)** Headless Selenium Wire script with automatic proxy auth
+- `examples/langchain_webbase_proxy.py` — **NEW (`v1.2.0`)** LangChain `WebBaseLoader` RAG ingestion wired to Webshare rotating backbone
+- `examples/proxy_health_benchmark.py` — **NEW (`v1.2.0`)** 1-command exit-IP & latency benchmarker for your 10 free proxies
+- `examples/crawl4ai_proxy_rotator.py` — Zero-429 AI RAG crawler wired to Webshare rotating endpoint for `Crawl4AI`
+- `examples/puppeteer_stealth_proxy.js` — Headless Node.js Puppeteer script with authenticated proxy rotation
+- `examples/selenium_authenticated_proxy.py` — Headless Selenium Wire script with automatic proxy auth
 - `examples/playwright_proxy.py` — Headless Chromium Playwright script with proxy username/password auth
 - `examples/scrapy_middleware.py` — Drop-in Scrapy `WebshareRotatingProxyMiddleware`
 - `examples/n8n_proxy_workflow.json` — Ready-to-import n8n HTTP Request node wired to Webshare rotating endpoint
 
-### Full Benchmarks, Code Generator & Interactive Savings Calculator
+### Full Benchmarks, Code Generator & Multilingual Guides
 - **Interactive 6-Stack AI Agent & Scraper Proxy Generator (Crawl4AI / Puppeteer / Selenium / HTTPX):** https://titanguard132.github.io/webshare-proxy-guide/crawl4ai-ai-agents-selenium-puppeteer-free-proxies-2026.html
 - **Interactive Proxy Cost Savings Calculator (Webshare vs. Bright Data / Oxylabs / Decodo):** https://titanguard132.github.io/webshare-proxy-guide/
+- **Español & Português (10 Proxies Gratis + IP Residencial Estática EE.UU.):** https://titanguard132.github.io/webshare-proxy-guide/webshare-proxies-residenciales-estaticos-es-pt-2026.html
 - **60-Second Free 10-Proxy & Chrome Extension Guide:** https://titanguard132.github.io/webshare-proxy-guide/free-10-proxies-no-credit-card.html
 - **Persian Guide (راهنمای فارسی آی‌پی ثابت و ۱۰ پروکسی رایگان):** https://titanguard132.github.io/webshare-proxy-guide/fa.html
