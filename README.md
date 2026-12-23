@@ -44,6 +44,7 @@ python proxy_rotator.py
 
 ### Included Ready-to-Run Files (`v1.3.0`)
 - `notebooks/webshare_free_proxy_rotator_colab.ipynb` — **NEW (`v1.3.0`)** 1-click Google Colab notebook with Dry-Run Demo Mode, safe `getpass` credentials, live `p.webshare.io:80` IP rotation & latency benchmark, async `httpx`, and `Crawl4AI` snippet
+- `examples/convert_proxies.py` — **NEW** Zero-dependency Python CLI converting `ip:port:user:pass` & mixed lists to HTTP, SOCKS5, Playwright JSON, cURL, and `.env` (`python examples/convert_proxies.py --demo`)
 - `proxy_rotator.py` — Live Webshare REST API v2 proxy loader + automatic retry & IP rotation for Python `requests`
 - `examples/langchain_webbase_proxy.py` — LangChain `WebBaseLoader` RAG ingestion wired to Webshare rotating backbone
 - `examples/proxy_health_benchmark.py` — 1-command exit-IP & latency benchmarker for your 10 free proxies
